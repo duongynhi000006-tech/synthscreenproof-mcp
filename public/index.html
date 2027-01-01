@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SynthScreenProof-MCP v1.0.0 - Biosecurity Screening &amp; AIxBio Safeguard Verifier</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; color: #14212e; line-height: 1.55; background: #f8fafc; }
+    header { background: #0f2744; color: #ffffff; padding: 1.5rem 1.75rem; border-radius: 10px; }
+    header h1 { margin: 0 0 0.35rem 0; font-size: 1.65rem; }
+    header p { margin: 0; color: #dbe7f5; font-size: 0.96rem; }
+    section { background: #ffffff; border: 1px solid #d9e2ec; border-radius: 10px; padding: 1.25rem 1.5rem; margin-top: 1.25rem; }
+    h2 { margin-top: 0; font-size: 1.15rem; color: #0f2744; border-bottom: 1px solid #e6edf5; padding-bottom: 0.4rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #e6edf5; }
+    th { background: #f0f4f8; color: #0f2744; }
+    code { background: #eef3f8; padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.88rem; }
+    a { color: #0b5cad; }
+    .badge { display: inline-block; background: #e3f2fd; color: #0d47a1; font-weight: 600; font-size: 0.8rem; padding: 0.18rem 0.55rem; border-radius: 999px; margin-right: 0.4rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SynthScreenProof-MCP v1.0.0</h1>
+    <p>Zero-dependency deterministic nucleic-acid synthesis screening verifier, AIxBio misuse-safeguard auditor, and rule-in evaluation integrity MCP server (MIT).</p>
+  </header>
+
+  <section>
+    <h2>Overview &amp; Biosecurity Scope</h2>
+    <p>
+      <span class="badge">MIT License</span>
+      <span class="badge">34 Rules (6+6+6+16)</span>
+      <span class="badge">5 MCP Tools</span>
+      <span class="badge">0 Dependencies</span>
+      <span class="badge">0 Real Pathogen Sequences</span>
+    </p>
+    <p>
+      <code>SynthScreenProof-MCP</code> is an offline-first, dual-runtime (Pure Web-Standard JS ESM + Pure Python 3.10+ stdlib) defensive verification suite built for nucleic-acid synthesis screening compliance (HHS 2023 <code>&lt;= 50 nt</code> target, 6-frame translation, KYC, 3-year <code>&gt;= 1095d</code> Merkle receipts, IBBIS Common Mechanism interoperability) and AIxBio technical safeguards (exact <code>BigInt</code> bps misuse classifier operating points, multi-turn/encoding jailbreak checks, tiered access, and pre-registered rule-in evaluations). All bundled calibration fixtures are strictly synthetic non-biological patterns (<code>synthetic_calibration_fixture: true</code>, <code>contains_real_pathogen_sequences: false</code>).
+    </p>
+    <p>
+      <strong>Endpoints &amp; Proposal:</strong>
+      <a href="/health">/health</a> |
+      <a href="/.well-known/mcp/server-card.json">/.well-known/mcp/server-card.json</a> |
+      <code>POST /mcp</code> (JSON-RPC 2.0, MCP 2025-03-26) |
+      <a href="/SynthScreenProof_MCP_Coefficient_Biosecurity_40k_Proposal.pdf">1-Page Proposal PDF</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Four Verification Pillars (34 Rules, 5 MCP Tools)</h2>
+    <table>
+      <thead>
+        <tr><th>Pillar</th><th>Rules</th><th>MCP Tool</th><th>Defensive Verification Coverage</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>SCRN</strong></td><td>6</td><td><code>synthscreen_verify_screening</code></td><td>HHS 2023 &lt;= 50 nt &amp; 6-frame coverage, canonical k-mer split-order stitch anti-evasion, synonymous codon-recoding parity, KYC (&lt;= 24h), RFC 6962 Merkle + HMAC (&gt;= 1095d), benchtop online lock.</td></tr>
+        <tr><td><strong>AIBG</strong></td><td>6</td><td><code>synthscreen_verify_aixbio_safeguards</code></td><td>Exact BigInt bps TPR (&gt;= 9900) / FPR (&lt;= 200), &gt;= 10-turn &amp; encoding jailbreak resilience, tiered access MFA/KYC, pre-emission sequence filter &amp; &lt;= 5 logprobs, fine-tune retention, HMAC lock.</td></tr>
+        <tr><td><strong>BIEV</strong></td><td>6</td><td><code>synthscreen_verify_eval_integrity</code></td><td>Pre-registered SHA-256 rule-in trigger, blinded control-arm (n &gt;= 30) BigInt micro-unit uplift halt, &gt;= 3 elicitation passes, 0 overlap IDs, &gt;= 2 external red-teamers + Merkle transcript, 0 protocol leaks.</td></tr>
+        <tr><td><strong>BIOS</strong></td><td>16</td><td><code>synthscreen_audit_config</code></td><td>Comment-stripped static auditor emitting OASIS SARIF 2.1.0 across synthesis-screening, benchtop-device, and AIxBio guardrail configs (0 comment false positives).</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Grant Proposal Summary (Rolling Unsolicited Proposal)</h2>
+    <p>
+      Submitted by <strong>Nguyen Quang Huy</strong> (independent open-source security engineer, Hanoi, Vietnam; <code>duongynhi000005@gmail.com</code>) as a rolling unsolicited technical safeguards proposal to <strong>Coefficient Giving - Biosecurity &amp; Pandemic Preparedness</strong> (<code>biosecurity@coefficientgiving.org</code>): <strong>$40,000 USD</strong> 16-week 3-milestone track (<code>M1 $14,000 + M2 $14,000 + M3 $12,000</code>) with an optional <strong>$18,000 USD</strong> 6-week Phase-1 Pilot, $0 prior grant funding, 0% equity, and $0/month ongoing edge ops.
+    </p>
+  </section>
+</body>
+</html>

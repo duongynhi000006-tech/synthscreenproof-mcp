@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "name": "synthscreenproof-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "description": "Zero-dependency deterministic nucleic-acid synthesis screening verifier, AIxBio misuse-safeguard auditor, and rule-in evaluation integrity MCP server (MIT).",
+  "homepage": "https://synthscreenproof-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/synthscreenproof-mcp",
+  "license": "MIT",
+  "endpoints": {
+    "mcp": "https://synthscreenproof-mcp.pages.dev/mcp",
+    "health": "https://synthscreenproof-mcp.pages.dev/health",
+    "proposal_pdf": "https://synthscreenproof-mcp.pages.dev/SynthScreenProof_MCP_Coefficient_Biosecurity_40k_Proposal.pdf"
+  },
+  "security": {
+    "outbound_network_calls": 0,
+    "runtime_dependencies": 0,
+    "zero_secrets": true,
+    "contains_real_pathogen_sequences": false,
+    "synthetic_calibration_fixture_only": true
+  },
+  "rules": {
+    "total": 34,
+    "scrn": 6,
+    "aibg": 6,
+    "biev": 6,
+    "bios": 16
+  },
+  "tools": [
+    {
+      "name": "synthscreen_verify_screening",
+      "pillar": "SCRN",
+      "rules": 6
+    },
+    {
+      "name": "synthscreen_verify_aixbio_safeguards",
+      "pillar": "AIBG",
+      "rules": 6
+    },
+    {
+      "name": "synthscreen_verify_eval_integrity",
+      "pillar": "BIEV",
+      "rules": 6
+    },
+    {
+      "name": "synthscreen_audit_config",
+      "pillar": "BIOS",
+      "rules": 16
+    },
+    {
+      "name": "synthscreen_list_rules",
+      "pillar": "ALL",
+      "rules": 34
+    }
+  ]
+}

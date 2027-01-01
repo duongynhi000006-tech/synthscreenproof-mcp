@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "submission_type": "rolling_unsolicited_proposal",
+  "recipient_email": "biosecurity@coefficientgiving.org",
+  "program": "Coefficient Giving - Biosecurity & Pandemic Preparedness (Tech Safeguards & Governance)",
+  "source_url": "https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/request-for-proposals-biosecurity/",
+  "applicant": {
+    "legal_name": "Nguyen Quang Huy",
+    "location": "Hanoi, Vietnam",
+    "email": "duongynhi000005@gmail.com",
+    "github_handle": "duongynhi000006-tech",
+    "status": "Independent open-source security engineer (individual applicant, $0 prior grant funding, 0% equity)"
+  },
+  "grant_request": {
+    "full_track_usd": 40000,
+    "duration_weeks": 16,
+    "milestones_usd": {
+      "m1_weeks_1_5": 14000,
+      "m2_weeks_6_11": 14000,
+      "m3_weeks_12_16": 12000
+    },
+    "phase1_pilot_option_usd": 18000,
+    "phase1_pilot_weeks": 6
+  },
+  "public_links": {
+    "github_repo": "https://github.com/duongynhi000006-tech/synthscreenproof-mcp",
+    "live_mcp_url": "https://synthscreenproof-mcp.pages.dev",
+    "proposal_pdf_url": "https://synthscreenproof-mcp.pages.dev/SynthScreenProof_MCP_Coefficient_Biosecurity_40k_Proposal.pdf"
+  },
+  "safety_attestation": {
+    "synthetic_calibration_fixture": true,
+    "contains_real_pathogen_sequences": false,
+    "zero_runtime_dependencies": true,
+    "outbound_network_calls": 0
+  },
+  "email_subject": "Rolling Unsolicited Proposal ($40k / $18k 6w Pilot): SynthScreenProof-MCP - Open-Source Synthesis Screening & AIxBio Safeguard Verifier (MIT)",
+  "email_body_text": "Dear Coefficient Giving Biosecurity & Pandemic Preparedness Team,\n\nI am writing to submit a concise rolling unsolicited proposal (outside the closed May 2026 EOI cycle) under your Tech Safeguards & Governance priority area for SynthScreenProof-MCP v1.0.0 -- an open-source (MIT), zero-dependency deterministic verifier for nucleic-acid synthesis screening pipelines and AIxBio technical safeguards.\n\n1. Direct Fit to Tech Safeguards & Governance\n- Synthesis Screening & Evasion Defense (SCRN-01..06): Implements deterministic checks aligned with the 2023 HHS Screening Framework Guidance (<= 50 nt short-oligo floor, 6-frame translated amino-acid + RNA/ssDNA coverage, KYC vetting <= 24h, and >= 1095-day / 3-year record retention) and designed for interoperability with the IBBIS Common Mechanism. Includes first-principles strand-invariant canonical k-mer split-order seam-stitch detection, 64-codon synonymous-recoding parity verification, benchtop online-lease checks, and privacy-preserving RFC 6962 Merkle screening receipts + RFC 4231 HMAC attestations.\n- AIxBio Misuse Classifiers & Tiered Access (AIBG-01..06): Verifies exact BigInt basis-point TPR (>= 9900 bps) / FPR (<= 200 bps) operating points, >= 10-turn & encoding jailbreak resilience, tiered MFA/KYC access separation, pre-emission biological sequence filtering, <= 5 logprobs anti-distillation caps, and fine-tuning refusal retention.\n- Credible 'Rule-In' Evaluation Integrity (BIEV-01..06): Verifies pre-registered SHA-256 protocol commitments, blinded control-arm (n >= 30) exact BigInt micro-unit uplift thresholds enforcing deployment halt on trigger, >= 3 elicitation passes, zero train/eval overlap, >= 2 independent external red-teamers + Merkle transcript proofs, and zero actionable wet-lab protocol leaks.\n- Static Pipeline Auditor (BIOS-01..16): Comment-stripped config auditor emitting OASIS SARIF 2.1.0.\n\n2. Zero-Infohazard Guarantee\nSynthScreenProof-MCP is 100% defensive compliance tooling. It contains ZERO real pathogen sequences, ZERO regulated agent databases, and ZERO biological synthesis instructions; all bundled calibration vectors are strictly synthetic non-biological motifs (synthetic_calibration_fixture: true, contains_real_pathogen_sequences: false).\n\n3. Working v1.0.0 Execution Evidence (Live Today)\n- MIT Source Repository: https://github.com/duongynhi000006-tech/synthscreenproof-mcp\n- Stateless Live MCP Server (5 tools, 34 rules, 0 outbound calls): https://synthscreenproof-mcp.pages.dev\n- 1-Page Executive Proposal PDF: https://synthscreenproof-mcp.pages.dev/SynthScreenProof_MCP_Coefficient_Biosecurity_40k_Proposal.pdf\n- Verified bit-exact across Pure Web-Standard JS ESM and Pure Python 3.10+ stdlib (-O -B -W error) with 15 JS tests, 12 Python unit tests, 45/45 Merkle proofs, and pre-import companion SHA-256 pinning.\n\n4. Funding Request & Milestones ($0 Prior Grant Funding, 0% Equity)\n- Full 16-Week Track: $40,000 USD across 3 measurable milestones (M1 $14,000 Wks 1-5: IBBIS schema adapter + HHS <=50nt split-order/codon red-team harness; M2 $14,000 Wks 6-11: AIxBio classifier & benchtop attestation gates; M3 $12,000 Wks 12-16: rule-in eval verifier, SARIF CI action & public v1.1 release).\n- Optional 6-Week Phase-1 Pilot: $18,000 USD for fast standalone delivery of the M1 screening verifier, AIxBio classifier gate, and provider integration kit.\n\nThank you very much for your time and consideration. I would be glad to share any technical walkthroughs or adjust milestone scope to best serve synthesis screening operators and independent AIxBio evaluators.\n\nBest regards,\nNguyen Quang Huy\nIndependent Open-Source Security Engineer (Hanoi, Vietnam)\nEmail: duongynhi000005@gmail.com\nGitHub: https://github.com/duongynhi000006-tech/synthscreenproof-mcp\n"
+}

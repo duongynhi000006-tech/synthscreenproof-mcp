@@ -1,0 +1,24 @@
+{
+  "name": "synthscreenproof-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic nucleic-acid synthesis screening verifier, AIxBio misuse-safeguard auditor, and rule-in evaluation integrity MCP server (MIT).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "homepage": "https://synthscreenproof-mcp.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongynhi000006-tech/synthscreenproof-mcp.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/synthscreen.test.mjs",
+    "verify": "node scripts/verify_stage_integrity.mjs",
+    "self-test": "node scripts/synthscreen_cli.mjs --self-test",
+    "pdf:check": "node scripts/build_proposal_pdf.mjs --check"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

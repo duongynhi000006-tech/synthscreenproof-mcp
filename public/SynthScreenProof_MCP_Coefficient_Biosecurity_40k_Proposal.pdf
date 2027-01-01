@@ -1,0 +1,220 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 9393 >>
+stream
+0.06 0.15 0.27 rg 36 704 540 56 re f
+1 1 1 rg
+BT /F2 16 Tf 48 738 Td (SynthScreenProof-MCP v1.0.0) Tj ET
+0.84 0.91 0.98 rg
+BT /F1 9.2 Tf 48 723 Td (Rolling Unsolicited Proposal - Coefficient Giving: Biosecurity & Pandemic Preparedness \(Tech Safeguards\)) Tj ET
+0.75 0.85 0.95 rg
+BT /F1 8.2 Tf 48 711 Td (Applicant: Nguyen Quang Huy \(Independent Engineer, Hanoi, Vietnam\)  |  duongynhi000005@gmail.com  |  MIT License) Tj ET
+0.95 0.97 0.99 rg 36 650 130.5 46 re f
+0.6 w 0.78 0.85 0.92 RG 36 650 130.5 46 re S
+0.09 0.25 0.45 rg
+BT /F2 7.2 Tf 43 684 Td (FULL GRANT ASK) Tj ET
+0.06 0.13 0.2 rg
+BT /F2 10 Tf 43 670 Td ($40,000 USD \(16 wks\)) Tj ET
+0.3 0.38 0.46 rg
+BT /F1 7.5 Tf 43 657 Td (M1 $14k + M2 $14k + M3 $12k) Tj ET
+0.95 0.97 0.99 rg 172.5 650 130.5 46 re f
+0.6 w 0.78 0.85 0.92 RG 172.5 650 130.5 46 re S
+0.09 0.25 0.45 rg
+BT /F2 7.2 Tf 179.5 684 Td (PHASE-1 PILOT OPT.) Tj ET
+0.06 0.13 0.2 rg
+BT /F2 10 Tf 179.5 670 Td ($18,000 USD \(6 wks\)) Tj ET
+0.3 0.38 0.46 rg
+BT /F1 7.5 Tf 179.5 657 Td (Fast validation track) Tj ET
+0.95 0.97 0.99 rg 309 650 130.5 46 re f
+0.6 w 0.78 0.85 0.92 RG 309 650 130.5 46 re S
+0.09 0.25 0.45 rg
+BT /F2 7.2 Tf 316 684 Td (WORKING ENGINE v1.0) Tj ET
+0.06 0.13 0.2 rg
+BT /F2 10 Tf 316 670 Td (34 Rules / 5 MCP Tools) Tj ET
+0.3 0.38 0.46 rg
+BT /F1 7.5 Tf 316 657 Td (JS ESM == Python 3.10+) Tj ET
+0.95 0.97 0.99 rg 445.5 650 130.5 46 re f
+0.6 w 0.78 0.85 0.92 RG 445.5 650 130.5 46 re S
+0.09 0.25 0.45 rg
+BT /F2 7.2 Tf 452.5 684 Td (OPS & SAFETY) Tj ET
+0.06 0.13 0.2 rg
+BT /F2 10 Tf 452.5 670 Td ($0/mo | 0 Pathogens) Tj ET
+0.3 0.38 0.46 rg
+BT /F1 7.5 Tf 452.5 657 Td (0% Equity | Synthetic-Only) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 10.5 Tf 36 632 Td (1. Rolling Unsolicited Fit: Tech Safeguards & Governance \(DNA/RNA Screening + AIxBio\)) Tj ET
+0.6 w 0.8 0.86 0.91 RG 36 628 m 576 628 l S
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 616 Td (Submitted out-of-cycle to biosecurity@coefficientgiving.org \(distinct from the closed May 2026 EOI cycle\),) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 604.5 Td (SynthScreenProof-MCP directly addresses Coefficient Giving's two core AIxBio technical safeguard priorities:) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 593 Td (\(a\) hardening nucleic-acid synthesis screening pipelines against split-order and synonymous-recoding evasion,) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 581.5 Td (and \(b\) verifying AIxBio misuse classifiers, tiered access controls, and pre-registered 'rule-in' evaluations.) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 570 Td (Zero-Infohazard Guarantee: v1.0.0 is strictly defensive compliance verification containing ZERO real pathogen) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.6 Tf 36 558.5 Td (sequences, ZERO regulated agent databases, and ZERO biological protocols \(synthetic_calibration_fixture: true\).) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 10.5 Tf 36 536 Td (2. Working v1.0.0 Verification Architecture \(34 Deterministic Rules, 0 Runtime Dependencies\)) Tj ET
+0.6 w 0.8 0.86 0.91 RG 36 532 m 576 532 l S
+0.91 0.94 0.97 rg 36 513 540 15 re f
+0.06 0.15 0.27 rg
+BT /F2 7.8 Tf 42 518 Td (Pillar / Rules) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.8 Tf 118 518 Td (MCP Tool Endpoint) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.8 Tf 278 518 Td (First-Principles Technical Verification Coverage) Tj ET
+0.09 0.25 0.45 rg
+BT /F2 7.6 Tf 42 499 Td (SCRN-01..06 \(6\)) Tj ET
+0.12 0.18 0.25 rg
+BT /F3 6.8 Tf 118 499 Td (synthscreen_verify_screening) Tj ET
+0.12 0.18 0.25 rg
+BT /F1 7.1 Tf 278 499 Td (HHS 2023 <=50nt & 6-frame, k-mer stitch, codon parity, KYC, >=1095d Merkle.) Tj ET
+0.97 0.98 0.99 rg 36 480.5 540 14.5 re f
+0.09 0.25 0.45 rg
+BT /F2 7.6 Tf 42 484.5 Td (AIBG-01..06 \(6\)) Tj ET
+0.12 0.18 0.25 rg
+BT /F3 6.8 Tf 118 484.5 Td (synthscreen_verify_aixbio_safeguards) Tj ET
+0.12 0.18 0.25 rg
+BT /F1 7.1 Tf 278 484.5 Td (Exact BigInt bps TPR>=9900/FPR<=200, >=10-turn guard, tiered KYC, logprobs<=5.) Tj ET
+0.09 0.25 0.45 rg
+BT /F2 7.6 Tf 42 470 Td (BIEV-01..06 \(6\)) Tj ET
+0.12 0.18 0.25 rg
+BT /F3 6.8 Tf 118 470 Td (synthscreen_verify_eval_integrity) Tj ET
+0.12 0.18 0.25 rg
+BT /F1 7.1 Tf 278 470 Td (Pre-registered SHA-256 rule-in halt, blinded n>=30 uplift, >=2 red-teamers.) Tj ET
+0.97 0.98 0.99 rg 36 451.5 540 14.5 re f
+0.09 0.25 0.45 rg
+BT /F2 7.6 Tf 42 455.5 Td (BIOS-01..16 \(16\)) Tj ET
+0.12 0.18 0.25 rg
+BT /F3 6.8 Tf 118 455.5 Td (synthscreen_audit_config) Tj ET
+0.12 0.18 0.25 rg
+BT /F1 7.1 Tf 278 455.5 Td (Comment-stripped YAML/config static auditor -> OASIS SARIF 2.1.0 \(0 FP\).) Tj ET
+0.09 0.25 0.45 rg
+BT /F2 7.6 Tf 42 441 Td (Catalog \(34\)) Tj ET
+0.12 0.18 0.25 rg
+BT /F3 6.8 Tf 118 441 Td (synthscreen_list_rules) Tj ET
+0.12 0.18 0.25 rg
+BT /F1 7.1 Tf 278 441 Td (34-rule parity across JS ESM \(pure Web\) == Python 3.10+ stdlib \(-O -B -W error\).) Tj ET
+0.5 w 0.78 0.85 0.92 RG 36 434 540 94 re S
+0.06 0.15 0.27 rg
+BT /F2 10.5 Tf 36 416 Td (3. Theory of Change, Interoperability & Cost-Effectiveness) Tj ET
+0.6 w 0.8 0.86 0.91 RG 36 412 m 576 412 l S
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 400 Td (- Bridges HHS 2023 Guidance & IBBIS Common Mechanism: Gives synthesis providers, benchtop device makers, and) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 388.5 Td (  AI safety red-teamers a single auditable verifier for short-oligo stitching, synonymous recoding, and 3-year) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 377 Td (  \(>= 1095-day\) RFC 6962 cryptographic screening receipts without exposing proprietary customer sequences.) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 365.5 Td (- Measurable Real-World Outcomes: Every milestone ships open MIT code, deterministic CI/SARIF gates, and) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 354 Td (  reproducible benchmarks that any lab or screening operator can self-host offline at $0/month operating cost.) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.5 Tf 36 342.5 Td (- Capital Efficiency: $40,000 USD total \(or $18,000 6-week Phase-1 pilot\), $0 prior grant funding, 0% equity.) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 10.5 Tf 36 318 Td (4. 16-Week Deliverable Roadmap & Milestone Budget \(or 6-Week $18k Pilot\)) Tj ET
+0.6 w 0.8 0.86 0.91 RG 36 314 m 576 314 l S
+0.91 0.94 0.97 rg 36 296 540 14 re f
+0.06 0.15 0.27 rg
+BT /F2 8 Tf 42 300 Td (Milestone) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 8 Tf 118 300 Td (Window) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 8 Tf 174 300 Td (Budget) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 8 Tf 232 300 Td (Concrete Measurable Deliverables \(MIT Open Source\)) Tj ET
+0.09 0.25 0.45 rg
+BT /F2 7.9 Tf 42 282 Td (M1 \(Pilot\)) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.9 Tf 118 282 Td (Wks 1-5) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.9 Tf 174 282 Td ($14,000) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.6 Tf 232 282 Td (IBBIS Common Mechanism schema adapter, HHS <=50nt split-order/codon red-team suite, CLI.) Tj ET
+0.97 0.98 0.99 rg 36 263.5 540 14.5 re f
+0.09 0.25 0.45 rg
+BT /F2 7.9 Tf 42 267.5 Td (M2) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.9 Tf 118 267.5 Td (Wks 6-11) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.9 Tf 174 267.5 Td ($14,000) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.6 Tf 232 267.5 Td (AIxBio multi-turn/encoding classifier verifier, tiered-access & benchtop attestation gates.) Tj ET
+0.09 0.25 0.45 rg
+BT /F2 7.9 Tf 42 253 Td (M3) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.9 Tf 118 253 Td (Wks 12-16) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.9 Tf 174 253 Td ($12,000) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.6 Tf 232 253 Td (Pre-registered rule-in eval verifier, SARIF 2.1.0 CI action, external audit & public release.) Tj ET
+0.97 0.98 0.99 rg 36 234.5 540 14.5 re f
+0.09 0.25 0.45 rg
+BT /F2 7.9 Tf 42 238.5 Td (Pilot Opt.) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.9 Tf 118 238.5 Td (Wks 1-6) Tj ET
+0.06 0.15 0.27 rg
+BT /F2 7.9 Tf 174 238.5 Td ($18,000) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 7.6 Tf 232 238.5 Td (Standalone M1 + AIxBio classifier gate + external provider integration kit \(fast validation\).) Tj ET
+0.5 w 0.78 0.85 0.92 RG 36 232 540 78 re S
+0.06 0.15 0.27 rg
+BT /F2 10.5 Tf 36 212 Td (5. Concrete Execution Evidence \(Shipped & Audited Today in v1.0.0\)) Tj ET
+0.6 w 0.8 0.86 0.91 RG 36 208 m 576 208 l S
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 196 Td (- Public Repository \(MIT\): https://github.com/duongynhi000006-tech/synthscreenproof-mcp) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 184.7 Td (- Live Stateless MCP Server: https://synthscreenproof-mcp.pages.dev \(/health, /mcp, server-card.json\)) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 173.39999999999998 Td (- Cryptographic & Dual-Runtime Parity: FIPS 180-4 SHA-256, RFC 4231 HMAC-SHA256, RFC 6962 Merkle proofs) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 162.09999999999997 Td (  \(45/45 trees n=1..9\), 64-codon 6-frame translation, strand-invariant canonical k-mer seam stitching, and exact) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 150.79999999999995 Td (  BigInt bps/micro-unit math verified bit-exact across JS ESM and Python 3.10+ stdlib \(-O -B -W error\).) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 139.49999999999994 Td (- Security & Provenance: Pre-import companion SHA-256 pinning \(O_NOFOLLOW + non-world-writable checks\),) Tj ET
+0.08 0.13 0.18 rg
+BT /F1 8.3 Tf 36 128.19999999999993 Td (  zero outbound network calls, 48h CVD policy \(SECURITY.md\), honest $0 prior grant funding, synthetic fixtures.) Tj ET
+0.6 w 0.78 0.85 0.92 RG 36 54 m 576 54 l S
+0.35 0.42 0.5 rg
+BT /F1 7.6 Tf 36 41 Td (SynthScreenProof-MCP v1.0.0  |  Nguyen Quang Huy  |  duongynhi000005@gmail.com  |  Zero Real Pathogen Sequences) Tj ET
+0.35 0.42 0.5 rg
+BT /F1 7.6 Tf 534 41 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000000331 00000 n 
+0000000406 00000 n 
+0000000474 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+9918
+%%EOF
